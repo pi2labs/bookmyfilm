@@ -17,7 +17,7 @@ const isDarkMode = computed(() => theme?.isDarkMode?.value ?? false)
       <p>Angaben gemäß § 5 DDG und § 18 Abs. 1 MStV</p>
       <p>
         Nagarjun Bagalore<br />
-        Wasserburger Lanndstraße 211<br />
+        Wasserburger Landstraße 211<br />
         81927 München<br />
         Deutschland
       </p>
@@ -35,6 +35,10 @@ const isDarkMode = computed(() => theme?.isDarkMode?.value ?? false)
       <section>
         <h2 class="mb-2 text-lg font-semibold">Hinweis</h2>
         <p>Bookmyfilm.de ist ein privates, nicht-kommerzielles Projekt.</p>
+      </section>
+      <section>
+        <h2 class="mb-2 text-lg font-semibold">Datenschutz</h2>
+        <p>Informationen zur Verarbeitung deiner Daten und zu Cookies findest du in unserer <router-link to="/datenschutz">Datenschutzerklärung</router-link>.</p>
       </section>
     </div>
   </article>

@@ -4,6 +4,7 @@ import { setPageMeta } from '../seo'
 import Home from '../pages/Home.vue'
 import MovieDetail from '../pages/MovieDetail.vue'
 import Impressum from '../pages/Impressum.vue'
+import Datenschutz from '../pages/Datenschutz.vue'
 
 const routes = [{
         path: '/',
@@ -22,6 +23,17 @@ const routes = [{
                 title: 'Impressum | bookmyfilm',
                 description: 'Impressum und Kontakt von bookmyfilm.de, dem kostenlosen Kinoprogramm für München.',
                 path: '/impressum'
+            }
+        }
+    },
+    {
+        path: '/datenschutz',
+        component: Datenschutz,
+        meta: {
+            seo: {
+                title: 'Datenschutzerklärung | bookmyfilm',
+                description: 'Datenschutzerklärung von bookmyfilm.de: welche Daten wir verarbeiten, welche Cookies wir nutzen und welche Rechte du hast.',
+                path: '/datenschutz'
             }
         }
     }

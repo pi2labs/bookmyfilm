@@ -12,6 +12,7 @@ const today = new Date().toISOString().slice(0, 10)
 const pages = [
   { loc: '/', changefreq: 'daily', priority: '1.0' },
   { loc: '/impressum', changefreq: 'yearly', priority: '0.2' },
+  { loc: '/datenschutz', changefreq: 'yearly', priority: '0.2' },
 ]
 
 async function fetchMovies() {
