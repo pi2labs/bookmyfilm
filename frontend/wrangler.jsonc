@@ -4,9 +4,21 @@
   "compatibility_date": "2026-12-08",
   "workers_dev": true,
   "preview_urls": true,
-  "previews": {},
+  // Small Worker that adds each movie's title and poster to movie pages
+  // for link previews. Everything else is served as static files.
+  "main": "./worker/index.js",
+  "vars": {
+    "API_BASE_URL": "https://bookmyfilm.onrender.com/api"
+  },
+  "previews": {
+    "vars": {
+      "API_BASE_URL": "https://bookmyfilm.onrender.com/api"
+    }
+  },
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "single-page-application"
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/movie/*"]
   }
 }
